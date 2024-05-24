@@ -1,0 +1,11 @@
+Arduino UNO
+
+Jumper Wires 
+
+Breadboard
+
+LCD Display With I2C Module
+
+Servo Motor
+
+IR Sensor
